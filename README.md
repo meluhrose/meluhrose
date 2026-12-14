@@ -1,26 +1,26 @@
 <div align="center">
 
-<h1>Howdy! 👋 I'm Mila.</h1>
+# Howdy! 👋 I'm Mila.
 
 <p>
-  I'm a Front-End Development student at Noroff who enjoys combining technology and design to create intuitive, responsive, and user-friendly web experiences.
+I'm a Frontend Developer based in Stavanger, Norway with a background in visual merchandising and leadership. I enjoy combining creativity, design and technology to create intuitive, responsive and accessible digital experiences.
+
+Through my Frontend Development studies at Noroff, I've developed a strong interest in modern web development, reusable components and user-centred design.
 </p>
 
-<p>
-  🌱 Always learning and exploring new technologies<br>
-  💡 Interested in front-end development, UI/UX, and accessible design<br>
-  🤝 Open to collaborating on beginner-friendly and open-source projects<br>
-  💼 <a href="https://www.linkedin.com/in/milacacho">Connect with me on LinkedIn</a><br>
-  🍜 Fun fact: I've mastered the art of making yaki udon!
-</p>
-
+## Get to know me:
+  - Passionate about frontend development and thoughtful design.
+  - Background in visual merchandising and leadership.
+  - Always learning and exploring new technologies.
+  - Open to junior developer opportunities and collaborative projects.
+  - **Fun fact:** I've mastered the art of making yaki udon 🍜
 </div>
 
 ---
 
 <div align="center">
 
-<h2>🛠️ Tech Stack</h2>
+## 🛠️ Tech Stack
 
 <p>
   <img src="https://www.readmecodegen.com/api/social-icon?name=html5&size=96" alt="HTML5" width="48"/>
@@ -35,12 +35,21 @@
   <img src="https://www.readmecodegen.com/api/social-icon?name=github&size=96" alt="GitHub" width="48"/>
 </p>
 
-<h3>📚 Currently Learning</h3>
+### 📚 Currently Learning
 
 <p>
   <img src="https://www.readmecodegen.com/api/social-icon?name=golang&size=96" alt="Go" width="48"/>
   <img src="https://www.readmecodegen.com/api/social-icon?name=python&size=96" alt="python" width="48"/>
 </p>
 
+## 💌 Let's connect!
+
+[Portfolio](https://meluhrose.github.io/Mila_Cacho_portfolio/)
+<br>
+[Linkedin](https://www.linkedin.com/in/milacacho)
+<br>
+Email: meluhrose@gmail.com
+
+Thanks for stopping by!
 </div>
 
