@@ -9,11 +9,15 @@ Through my Frontend Development studies at Noroff, I've developed a strong inter
 </p>
 
 ## Get to know me:
-  - Passionate about frontend development and thoughtful design.
-  - Background in visual merchandising and leadership.
-  - Always learning and exploring new technologies.
-  - Open to junior developer opportunities and collaborative projects.
-  - **Fun fact:** I've mastered the art of making yaki udon 🍜
+Passionate about frontend development and thoughtful design.
+
+Background in visual merchandising and leadership.
+  
+Always learning and exploring new technologies.
+
+Open to junior developer opportunities and collaborative projects.
+
+**Fun fact:** I've mastered the art of making yaki udon 🍜
 </div>
 
 ---
@@ -48,8 +52,7 @@ Through my Frontend Development studies at Noroff, I've developed a strong inter
 <br>
 [Linkedin](https://www.linkedin.com/in/milacacho)
 <br>
-Email: meluhrose@gmail.com
+meluhrose@gmail.com
 
-Thanks for stopping by!
 </div>
 
